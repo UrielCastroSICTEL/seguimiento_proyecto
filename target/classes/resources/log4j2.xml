@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration>
+	<Appenders>
+		<Console name="LogToConsole" target="SYSTEM_OUT">
+			<PatternLayout
+				pattern="%highlight{%d [%t] %-5level %c{1} : %msg%n%throwable}{FATAL=white, ERROR=red, WARN=blue, INFO=black, DEBUG=green, TRACE=blue}" />
+		</Console>
+		<!-- <File name="LogToFile" fileName="logs/dns_noti.log" filePattern="logs/dns_noti.%d{yyyy-MM-dd}.log"> 
+			<PatternLayout> <Pattern>%d %p %logger{36} : %msg%n</Pattern> </PatternLayout> 
+			</File> -->
+		<RollingFile name="LogToFileRolli"
+			fileName="logs/espacio_trabajo_noti.log"
+			filePattern="logs/espacio_trabajo_noti.%d{yyyy-MM-dd}.log"
+			ignoreExceptions="false">
+			<PatternLayout>
+				<Pattern>%d{yyyy-MM-dd HH:mm:ss} %p %c{1} %m%n</Pattern>
+			</PatternLayout>
+			<TimeBasedTriggeringPolicy />
+		</RollingFile>
+	</Appenders>
+	<Loggers>
+		<Root level="info">
+			<!-- <AppenderRef ref="LogToFile" /> -->
+			<AppenderRef ref="LogToFileRolli" />
+			<AppenderRef ref="LogToConsole" />
+		</Root>
+	</Loggers>
+</Configuration>

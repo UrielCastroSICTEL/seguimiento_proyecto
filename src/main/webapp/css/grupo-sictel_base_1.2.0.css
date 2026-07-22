@@ -1,0 +1,1300 @@
+:root, :root.light {
+	--gs_color-BA01: #FFFFFF;
+	--gs_color-BA02: #000000;
+	--gs_color-VI01: #AF35AC;
+	--gs_color-VE01: #01D21A;
+	--gs_color-RO01: #DB2763;
+	--gs_color-AZ01: #00C2FF;
+	--gs_color-AZ02: #0599E3;
+	--gs_color-AZ03: #00C2FF;
+	--gs_color-AZ04: #183264;
+	--gs_color-AZ05: #0E213A;
+	--gs_color-GR01: #D0D0D0;
+	--gs_color-GR02: #808082;
+	--gs_color-GR03: #2F2F33;
+	--gs_conf_main-BA01: var(--gs_color-BA01);
+	--gs_conf_main-BA02: var(--gs_color-AZ04);
+	--gs_conf_main-BA03: var(--gs_color-GR01);
+	--gs_conf_main-BA04: var(--gs_color-RO01);
+	--gs_conf_main-BA05: var(--gs_color-AZ05);
+	--gs_conf_main-TX01: var(--gs_color-BA01);
+	--gs_conf_main-TX02: var(--gs_color-VE01);
+	--gs_conf_main-TX03: var(--gs_color-AZ04);
+	--gs_conf_main-TX04: var(--gs_color-AZ02);
+	--gs_conf_main-TX05: var(--gs_color-BA02);
+	--gs_conf_main-TX06: var(--gs_color-AZ05);
+	--gs_conf_main-TX07: var(--gs_color-RO01);
+	--gs_conf_main-TX08: var(--gs_color-AZ05);
+	--gs_conf_main-BO01: var(--gs_color-GR03);
+	--gs_conf_main-BO02: var(--gs_color-BA02);
+	--gs_conf_main-BO03: var(--gs_color-BA01);
+}
+
+:root.dark {
+	--gs_conf_main-BA03: var(--gs_color-GR03);
+	--gs_conf_main-TX03: var(--gs_color-BA01);
+	--gs_conf_main-TX08: var(--gs_color-AZ01);
+	--gs_conf_main-BO01: var(--gs_color-BA01);
+}
+
+@font-face {
+	font-family: 'DIN Pro';
+	src: url(../font/DINPro-Regular.otf) format("opentype");
+}
+
+@font-face {
+	font-family: 'DIN Pro Bold';
+	src: url("../font/DINPro-Bold.otf") format("opentype");
+}
+
+body {
+	font-family: 'DIN Pro';
+	background: var(--gs_conf_main-BA03);
+	margin: 10px;
+}
+
+.conte-main {
+	height: calc(100% - 20px);
+	background: var(--gs_conf_main-BA01);
+	display: flex;
+	flex-direction: row;
+	width: calc(100% - 20px);
+	position: absolute;
+}
+
+.conte-main_menu {
+	background: var(--gs_conf_main-BA02);
+	height: 100%;
+	width: 120px;
+}
+
+.conte-main_menu_logo {
+	margin-top: 5px;
+	margin-bottom: 10px;
+	height: 150px;
+	width: 120px;
+	fill: var(--gs_conf_main-TX01);
+}
+
+.conte-main_menu_conte {
+	height: calc(100% - 165px);
+	width: 100%;
+}
+
+.conte-main_menu_conte_btn {
+	height: 60px;
+	width: 100%;
+}
+
+.conte-main_menu_conte_btns {
+	height: calc(100% - 70px);
+	width: 100%;
+}
+
+.conte-main_menu_conte_opci {
+	display: flex;
+	flex-direction: row;
+	align-content: center;
+	justify-content: center;
+	width: 100%;
+	height: 40px;
+	padding: 10px 0 10px 0;
+	cursor: pointer;
+	align-items: center;
+}
+
+.conte-main_menu_conte_text {
+	font-family: 'DIN Pro Bold', sans-serif;
+	display: none;
+	align-items: center;
+	height: 40px;
+	background: var(--gs_conf_main-BA02);
+	color: var(--gs_conf_main-TX02);
+	position: absolute;
+	left: 95px;
+	padding-right: 30px;
+	z-index: 5;
+}
+
+.conte-main_menu_conte_icon {
+	width: 30px;
+	fill: var(--gs_conf_main-TX01);
+	position: relative;
+}
+
+.conte-main_menu_conte_icon .sup {
+	color: var(--gs_conf_main-TX02);
+	position: absolute;
+    top: -10px;
+    right: -15px;
+    border: none;
+    display: flex;
+    font-size: large;
+    font-weight: bold;
+}
+
+.conte-main_menu_conte_opci:hover .conte-main_menu_conte_icon {
+	fill: var(--gs_conf_main-TX02);
+}
+
+.conte-main_menu_conte_opci:hover .conte-main_menu_conte_text {
+	display: flex;
+	fill: var(--gs_conf_main-TX02);
+}
+
+.conte-main_left {
+	width: calc(100% - 120px);
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+}
+
+.conte-main_header {
+	background: var(--gs_conf_main-BA02);
+	height: 70px;
+	width: 100%;
+	fill: var(--gs_conf_main-TX01);
+	color: var(--gs_conf_main-TX01);
+}
+
+.conte-main_header_user {
+	display: flex;
+	flex-direction: row-reverse;
+	align-items: center;
+	height: 100%;
+}
+
+.conte-main_header_user_ico {
+	width: 40px;
+	margin: 10px
+}
+
+/* .conte-main_header_user_txt {} */
+.conte-main_header_btn_sm {
+	display: flex;
+	width: 70px;
+	border-color: var(--gs_conf_main-TX01);
+	border-style: solid;
+	border-width: 1px;
+	margin: 10px;
+	border-top-width: 0px;
+	border-bottom-width: 0px;
+	cursor: pointer;
+}
+
+.conte-main_header_btn_sm svg {
+	border-color: rgb(101, 192, 231);
+	background: rgb(156, 214, 239);
+	border-radius: 100px;
+	border: 2px solid #65c0e7;
+	margin: 5px;
+	transition: all 2s ease-out;
+}
+
+.switch_mode {
+	transition: all 1s ease-out;
+}
+
+.conte-main_conte {
+	background: var(--gs_conf_main-BA03);
+	height: calc(100% - 71px);
+	width: calc(100% - 1px);
+	color: var(--gs_conf_main-TX03);
+	position: relative;
+	height: calc(100% - 71px);
+}
+
+.conte-main_conte_data {
+	height: 100%;
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+}
+
+.conte-main_conte_data_ti {
+	font-family: 'DIN Pro Bold', sans-serif;
+	font-size: x-large;
+	padding: 15px 25px 15px 15px;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
+}
+
+/* .conte-main_conte_data_ti .noCont {
+	font-size: medium;
+	color: var(--general_txt_a);
+}
+
+.conte-main_conte_data_ti .noCont .no {
+	color: red;
+	cursor: cell;
+} */
+.conte-main_conte_data_co {
+	overflow-y: auto;
+	padding: 5px 15px;
+	height: calc(100% - 80px);
+}
+
+.conte-main_conte_data_co::-webkit-scrollbar {
+	--webkit-appearance: none;
+}
+
+.conte-main_conte_data_co::-webkit-scrollbar:vertical {
+	width: 10px;
+}
+
+.conte-main_conte_data_co::-webkit-scrollbar:horizontal {
+	width: 10px;
+}
+
+.conte-main_conte_data_co::-webkit-scrollbar-thumb {
+	border-radius: 8px;
+	background-color: var(--gs_color-RO01);
+}
+
+/***               [INI] MODAL               ***/
+.modal {
+	color: var(--gs_conf_main-TX03);
+	display: none;
+	position: fixed;
+	z-index: 200;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	overflow: auto;
+	background-color: rgba(0, 0, 0, 0.5);
+	align-content: center;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.modal-contenido-none {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	align-content: center;
+	width: 100%;
+	height: 100%;
+	animation: colors 10s infinite;
+}
+
+.modal-contenido, .modal-contenido-ext   {
+	background-color: var(--gs_conf_main-BA03);
+	box-shadow: 2px 2px 10px var(--gs_conf_main-BO02);
+	padding: 20px;
+	border: 1px solid var(--gs_conf_main-BO01);
+	border-radius: 10px;
+	width: 50%;
+	text-align: center;
+}
+
+.modal-contenido-ext {
+	width: 70%;
+    overflow-y: auto;
+    max-height: calc(100% - 80px);
+}
+
+.modal-contenido-ext::-webkit-scrollbar {
+	--webkit-appearance: none;
+}
+
+.modal-contenido-ext::-webkit-scrollbar:vertical {
+	width: 10px;
+}
+
+.modal-contenido-ext::-webkit-scrollbar:horizontal {
+	width: 10px;
+}
+
+.modal-contenido-ext::-webkit-scrollbar-thumb {
+	border-radius: 8px;
+	background-color: var(--gs_color-RO01);
+}
+
+.modal-titulo {
+	height: 60px;
+}
+
+.modal-loading {
+	display: flex;
+	flex-direction: column;
+	align-content: center;
+	justify-content: center;
+	height: 230px;
+}
+
+.modal-loading-cont {
+	text-align: center;
+	display: flex;
+	justify-content: center;
+}
+
+#modalConfirResultHtml .container {
+	position: inherit;
+}
+
+/***               [FIN] MODAL               ***/
+
+/***             [INI] CUSTOM KPI             ***/
+.conte-main_conte_data_co-kpis {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	justify-content: center;
+	width: 100%;
+}
+
+.conte-main_conte_data_co-kpis .kpi {
+	margin: 5px;
+	padding: 10px;
+	box-shadow: 0 2px 5px 0 var(--gs_conf_main-BO01);
+	background: var(--gs_conf_main-BA01);
+	height: 50px;
+	min-width: 190px;
+	max-width: 250px;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+}
+
+.conte-main_conte_data_co-kpis .kpi svg {
+	width: 35px;
+	fill: var(--gs_conf_main-TX03);
+}
+
+.conte-main_conte_data_co-kpis .kpi .kpi_txt {
+	display: flex;
+	flex-direction: column;
+	text-align: right;
+}
+
+.conte-main_conte_data_co-kpis .kpi .kpi_value {
+	font-weight: bolder;
+	font-size: 22px;
+}
+
+.conte-main_conte_data_co-kpis .kpi.link {
+	cursor: pointer;
+}
+
+.conte-main_conte_data_co-kpis .kpi.link:hover {
+	color: var(--gs_conf_main-TX04);
+}
+
+.conte-main_conte_data_co-kpis .kpi.link:hover svg {
+	fill: var(--gs_conf_main-TX04);
+}
+
+/***             [INI] CUSTOM KPI             ***/
+
+/***                [INI] FORM                ***/
+.form-shipping-cont_opc {
+	display: flex;
+	padding: 5px;
+}
+
+.form-secc {
+	width: 100%;
+	padding-bottom: 30px;
+}
+
+.form-secc .conte {
+	padding: 15px;
+	border: 1.5px solid var(--gs_conf_main-BO01);
+}
+
+.form-secc .conte .titulo {
+	color: var(--gs_conf_main-TX03);
+	position: relative;
+	top: -27px;
+	left: 10px;
+	padding: 0 10px;
+	background: var(--gs_conf_main-BA03);
+	font-weight: bold;
+}
+
+.form-secc .inputs {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+}
+
+.form-input-grupo {
+	margin-bottom: 10px;
+	display: flex;
+	flex-direction: column;
+	padding: 0px 10px;
+}
+
+.form-input-grupo.comple {
+	width: calc(100% - 20px);
+}
+
+.form-input-grupo.mitad {
+	width: calc(50% - 20px);
+}
+
+.form-input-grupo.tercio {
+	width: calc(33% - 20px);
+}
+
+.form-input-grupo.tercio2 {
+	width: calc(66% - 20px);
+}
+
+.form-input-grupo .grupo_label {
+	font-weight: bold;
+	padding: 3px 0px;
+}
+
+.form-input-grupo .grupo_input {
+	display: block;
+	padding: 5px 10px;
+	font-size: medium;
+	font-weight: bold;
+	line-height: 1.5;
+	color: var(--gs_conf_main-TX05);
+	background-color: var(--gs_conf_main-BA01);
+	background-clip: padding-box;
+	border: 1px solid var(--gs_conf_main-BA03);
+	border-radius: 5px;
+}
+
+.form-input-grupo .grupo_text {
+	display: block;
+	padding: 5px 10px;
+	font-size: small;
+	line-height: 1.5;
+	color: var(--gs_conf_main-TX05);
+	background-color: var(--gs_conf_main-BA01);
+	background-clip: padding-box;
+	border: 1px solid var(--gs_conf_main-BA03);
+	border-radius: 5px;
+}
+
+.form-input-grupo .botonera {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-evenly;
+	align-items: center;
+}
+
+.form-input-grupo .grupo_edit_c {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	position: absolute;
+	background-color: var(--gs_conf_main-BA02);
+	fill: var(--gs_conf_main-TX01);
+	border-radius: 50%;
+	cursor: pointer;
+	content: "";
+	width: 35px;
+	height: 35px;
+	right: 30px;
+	top: -30px;
+	border: solid 2px var(--gs_conf_main-BA02);
+	box-shadow: 0px 1px 2px 0px var(--gs_conf_main-BO01);
+}
+
+.form-input-grupo .grupo_edit_c:hover {
+	border: solid 2px var(--gs_color-VE01);
+	background-color: var(--gs_conf_main-TX01);
+	fill: var(--gs_conf_main-BA02);
+}
+
+.form-input-grupo .grupo_edit {
+	width: 25px;
+	right: 25px;
+}
+
+.form-input-grupo .grupo_add {
+	display: flex;
+	flex-direction: row;
+	position: relative;
+	align-items: center;
+}
+
+.form-input-grupo .grupo_add span {
+	height: 30px;
+	min-width: 30px;
+	padding: 0px 5px;
+	cursor: pointer;
+}
+
+.form-input-grupo .grupo_add input, .form-input-grupo .grupo_add textarea {
+	width: 100%;
+}
+
+.form-input-grupo .grupo_add select {
+	width: calc(100% + 1px)
+}
+
+.form-input-add-cont {
+	display: flex;
+	padding: 0px 10px;
+	margin-bottom: 10px;
+	flex-direction: row;
+	flex-wrap: wrap;
+}
+
+.form-input-add-cont .conteElement {
+	fill: var(--gs_conf_main-TX01);
+	color: var(--gs_conf_main-TX01);
+	background: var(--gs_conf_main-BA02);
+	margin: 5px;
+	padding: 10px;
+	border-radius: 5px;
+	display: flex;
+	align-items: center;
+}
+
+.form-input-add-cont .conteElement .ico {
+	fill: var(--gs_color-RO01);
+	cursor: pointer;
+	padding: 0px 0px 0px 10px;
+}
+
+.form-input-add-cont .conteElement .numb {
+	color: var(--gs_conf_main-TX02);
+    padding: 0px 10px 0px 0px;
+    font-weight: bold;
+    font-size: x-large;
+}
+
+.form-input-add-cont .conteElement .ico svg {
+	width: 20px;
+}
+
+.input-invalid {
+	border: 2px solid var(--gs_color-RO01);
+	box-shadow: 5px 5px 0px var(--gs_color-RO01);
+}
+
+/***                [FIN] FORM                ***/
+
+/***            [INI] CUSTOM BOTON            ***/
+.button-container {
+	margin: 25px 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: row;
+}
+
+.button-container_s {
+	margin: 5px 0;
+	max-width: 240px;
+}
+
+.button {
+	font-family: 'DIN Pro';
+	font-weight: bold;
+	font-size: medium;
+	border-radius: 3px;
+	cursor: pointer;
+	padding: 5px;
+	display: flex;
+	transition: 0.3s;
+	min-width: 150px;
+	justify-content: center;
+	transition: all 0.25s 0s ease-out;
+	align-items: center;
+}
+
+.button svg {
+	height: 32px;
+	padding: 2px;
+}
+
+.button.ok {
+	background-color: var(--gs_conf_main-BA02);
+	color: var(--gs_conf_main-TX01);
+	fill: var(--gs_conf_main-TX01);
+	border: 1px solid var(--gs_conf_main-BO01);
+}
+
+.button.ok:hover {
+	background-color: var(--gs_conf_main-TX01);
+	color: var(--gs_conf_main-BA02);
+	fill: var(--gs_conf_main-BA02);
+	transform: translateY(-2px);
+}
+
+.button.bu {
+	background-color: var(--gs_conf_main-BA01);
+	color: var(--gs_conf_main-TX06);
+	fill: var(--gs_conf_main-TX06);
+	border: 1px solid var(--gs_conf_main-BO01);
+}
+
+.button.bu:hover {
+	background-color: var(--gs_conf_main-TX06);
+	color: var(--gs_conf_main-BA01);
+	fill: var(--gs_conf_main-BA01);
+	transform: translateY(-2px);
+}
+
+.button.er {
+	background-color: var(--gs_conf_main-BA04);
+	color: var(--gs_conf_main-TX01);
+	fill: var(--gs_conf_main-TX01);
+	border: 1px solid var(--gs_conf_main-BO01);
+}
+
+.button.er:hover {
+	background-color: var(--gs_conf_main-TX01);
+	color: var(--gs_conf_main-BA04);
+	fill: var(--gs_conf_main-BA04);
+	transform: translateY(-2px);
+}
+
+.button.er1 {
+	background-color: var(--gs_conf_main-BA05);
+	color: var(--gs_conf_main-TX01);
+	fill: var(--gs_conf_main-TX01);
+	border: 1px solid var(--gs_conf_main-BO01);
+}
+
+.button.er1:hover {
+	background-color: var(--gs_conf_main-TX01);
+	color: var(--gs_conf_main-BA05);
+	fill: var(--gs_conf_main-BA05);
+	transform: translateY(-2px);
+}
+
+.button-separador {
+	width: 30px;
+}
+
+/***            [INI] CUSTOM RESULT            ***/
+.msg-result {
+	display: flex;
+	flex-direction: row;
+	align-content: center;
+	justify-content: center;
+}
+
+.msg-result_ico {
+	width: 70px;
+	padding-right: 20px;
+}
+
+.msg-result_txt {
+	text-align: left;
+}
+
+/***            [FIN] CUSTOM RESULT            ***/
+
+/***      [INI] CUSTOM CONTAINER PROYECT      ***/
+
+.proyecto {
+	padding: 8px;
+	position: relative;
+}
+
+.proyecto .cont {
+	padding: 16px;
+	background: var(--gs_conf_main-BA05);
+	color: var(--gs_conf_main-TX02);
+}
+
+.proyecto .cont-cab {
+	display: flex;
+	flex-direction: column;
+	font-size: smaller;
+}
+
+.proyecto .cont-pie {
+	text-align: right;
+	margin-bottom: 0;
+	font-size: x-small;
+	font-weight: bold;
+	color: var(--gs_conf_main-TX01);
+}
+
+.proyecto .cont-btn {
+	position: absolute;
+    top: -5px;
+    right: -7px;
+	border: none;
+	font-size: x-large;
+	display: flex;
+}
+
+.proyecto .cont-btn svg {
+	width: 20px;
+}
+
+.proyecto .cont-btn .btn {
+	display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    border-radius: 50%;
+    cursor: pointer;
+    content: "";
+    padding: 3px;
+    box-shadow: 0px 1px 2px 0px var(--gs_conf_main-BO01);
+    margin: 0px 2px;
+	transition: 0.5s;
+	transition: all 0.25s 0s ease-out;
+}
+
+.proyecto .cont-btn .btn.blu {
+    fill: var(--gs_conf_main-TX06);
+    border: solid 1px var(--gs_conf_main-TX06);
+    background-color: var(--gs_conf_main-BA01);
+}
+
+.proyecto .cont-btn .btn.blu:hover {
+    fill: var(--gs_conf_main-BA01);
+    border: solid 1px var(--gs_conf_main-BA01);
+    background-color: var(--gs_conf_main-TX06);
+    transform: translateY(-2px);
+}
+
+.proyecto .cont-btn .btn.roj {
+    fill: var(--gs_conf_main-TX07);
+    border: solid 1px var(--gs_conf_main-TX07);
+    background-color: var(--gs_conf_main-BA01);
+}
+
+.proyecto .cont-btn .btn.roj:hover {
+    fill: var(--gs_conf_main-BA01);
+    border: solid 1px var(--gs_conf_main-BA01);
+    background-color: var(--gs_conf_main-TX07);
+    transform: translateY(-2px);
+}
+
+.proyecto .indicador {
+	background-color: var(--gs_conf_main-BA04);
+    color: var(--gs_conf_main-TX01);
+    fill: var(--gs_conf_main-TX01);
+    font-size: x-large;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    position: relative;
+}
+
+.proyecto .indicador::after {
+	content: "";
+    position: absolute;
+    left: -10px;
+    width: 0;
+    right: 0;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-right: 10px solid var(--gs_conf_main-BA04);
+}
+
+.proyecto .titulo-01 {
+	color: var(--gs_conf_main-TX01);
+}
+
+.proyecto .titulo-02 {
+	color: var(--gs_conf_main-TX02);
+}
+
+.proyecto .titulo-03 {
+	color: var(--gs_conf_main-TX04);
+}
+
+.proyecto .titulo-04 {
+	color: var(--gs_conf_main-TX07);
+}
+
+.proyecto .link:link {
+	color: var(--gs_conf_main-TX04);
+}
+
+.proyecto .link:hover {
+	color: var(--gs_conf_main-TX02);
+}
+
+.proyecto .link:visited {
+	color: var(--gs_conf_main-TX02);
+}
+
+.proyecto .separador {
+	margin: 5px 0px;
+}
+
+.proyecto .espa {
+	margin-left: 10px;
+}
+
+/***      [FIN] CUSTOM CONTAINER PROYECT      ***/
+
+/***            [FIN] CUSTOM BOTON            ***/
+
+/***            [INI] CUSTOM TABLE            ***/
+
+.report-basic {
+    width: 100%;
+    border: 0;
+    padding: 0;
+    margin: 0px auto;
+}
+
+.report-basic th {
+    font-size: medium;
+    font-weight: bold;
+    padding-right: 5px;
+    color: var(--general_tit);
+}
+
+.report-basic td {
+    font-size: medium;
+	padding-right: 5px;
+}
+
+.report-basic svg {
+	height: 17px;
+	width: 17px;
+}
+
+.report-basic thead .report-basic_separador {
+	height: 0px;
+	background: var(--gs_conf_main-TX08);
+}
+
+.report-basic_separador_w {
+	height: 3px;
+}
+
+/***            [FIN] CUSTOM TABLE            ***/
+
+/***           [INI] CUSTOM SELECT            ***/
+.wrapper {
+    width: 60%;
+    margin: 15px auto;
+    font-family: 'DIN Pro Bold', sans-serif;
+    color: var(--gs_conf_main-TX01);
+    fill: var(--gs_conf_main-TX01);
+    background-color: var(--gs_conf_main-BA05);
+    text-transform: uppercase;
+    position: relative;
+    transition: width 0.5s;
+    will-change: width;
+}
+
+.select_wrap {
+    margin: 15px auto;
+    position: relative;
+    user-select: none;
+}
+
+.select_wrap .default_option {
+    border-radius: 5px;
+    position: relative;
+    cursor: pointer;
+}
+
+.select_wrap .default_option:before {
+    content: "";
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    width: 10px;
+    height: 10px;
+    border: 3px solid;
+    border-color: transparent transparent var(--gs_conf_main-BA01) var(--gs_conf_main-BA01);
+    transform: rotate(-45deg);
+}
+
+.select_wrap .select {
+    left: 0;
+    top: 55px;
+    width: 100%;
+    margin: 3px 0;
+    background: var(--gs_conf_main-BA02);
+    color: var(--gs_conf_main-TX01);
+    fill: var(--gs_conf_main-TX01);
+    border-radius: 5px;
+    display: none;
+}
+
+.select_wrap .select:first-child:hover {
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.select_wrap .select:last-child:hover {
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.select_wrap .select .option:hover {
+    background: var(--gs_conf_main-BA01);
+    color: var(--gs_conf_main-TX06);
+    fill: var(--gs_conf_main-TX06);
+}
+
+.select_wrap .option {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--gs_conf_main-BA03);
+}
+
+.select_wrap .option .icon {
+    width: 32px;
+    height: 32px;
+    margin: 0px 15px;
+    fill: var(--claro);
+}
+
+.select_wrap.active .select {
+    display: block;
+}
+
+.select_wrap.active .default_option:before {
+    top: 25px;
+    transform: rotate(-225deg);
+}
+
+/***           [FIN] CUSTOM SELECT            ***/
+
+/***          [INI] CUSTOM CHECKBOX           ***/
+
+/* .check_cont {
+    padding: 10px 20px;
+}
+
+.check_cont:first-child {
+    margin-top: 50px;
+}
+
+.check_input {
+    position: relative;
+    outline: none;
+}
+
+.check_input::before {
+    content: "";
+    display: block;
+    border-radius: 50%;
+    position: absolute;
+    top: 75%;
+    left: 50%;
+    transform: translateX(calc(-50% - 1px)) translateY(calc(-50% - 1px));
+    z-index: 10;
+    animation: initial;
+}
+
+.check_input::after {
+    content: "";
+    display: block;
+    width: 15px;
+    height: 15px;
+    border: 2px solid var(--azul_s);
+    border-radius: 5px;
+    position: absolute;
+    top: 75%;
+    left: 50%;
+    transform: translateX(calc(-50% - 1px)) translateY(calc(-50% - 1px));
+    background: white;
+}
+
+.check_input:checked::before {
+    animation: onChecked 0.5s 1 forwards;
+}
+
+.check_input:checked::after {
+    background: deepskyblue;
+}
+
+.check_input:not(:checked)::before {
+    animation: onUnchecked 0.5s 1 forwards;
+}
+
+@keyframes onChecked {
+    0% {
+        background: var(--azul_f);
+        width: 0;
+        height: 0;
+    }
+    50% {
+        background: rgba(0, 191, 255, 0.2);
+        width: 50px;
+        height: 50px;
+    }
+    100% {
+        background: rgba(0, 191, 255, 0);
+    }
+}
+
+@keyframes onUnchecked {
+    0% {
+        background: var(--azul_f);
+        width: 0;
+        height: 0;
+    }
+    50% {
+        background: rgba(0, 191, 255, 0.2);
+        width: 50px;
+        height: 50px;
+    }
+    100% {
+        background: rgba(0, 191, 255, 0);
+    }
+} */
+
+/***          [FIN] CUSTOM CHECKBOX           ***/
+
+/***               [INI] LOADER               ***/
+.loader {
+    --speed: 1000ms;
+    position: relative;
+    font-size: 2.5em;
+    margin: 30px;
+}
+
+.loader .tile {
+    width: 1em;
+    height: 1em;
+    animation: var(--speed) ease infinite jump;
+    transform-origin: 0 100%;
+    will-change: transform;
+}
+
+.loader .tile::before {
+    content: "";
+    display: block;
+    width: inherit;
+    height: inherit;
+    border-radius: 0.15em;
+    background-color: currentColor;
+    animation: var(--speed) ease-out infinite spin;
+    will-change: transform;
+}
+
+.loader::after {
+    content: "";
+    display: block;
+    width: 1.1em;
+    height: 0.2em;
+    background-color: var(--general_txt);
+    opacity: 0.5;
+    border-radius: 60%;
+    position: absolute;
+    left: -0.05em;
+    bottom: -0.1em;
+    z-index: -1;
+    animation: var(--speed) ease-in-out infinite shadow;
+    filter: blur(0.02em);
+    will-change: transform filter;
+}
+
+
+@keyframes jump {
+    0% { transform: scaleY(1) translateY(0); }
+    16% { transform: scaleY(0.6) translateY(0); }
+    22% { transform: scaleY(1.2) translateY(-5%); }
+    24%, 62% { transform: scaleY(1) translateY(-33%); }
+    66% { transform: scaleY(1.2) translateY(0); }
+    72% { transform: scaleY(0.8) translateY(0); }
+    88% { transform: scaleY(1) translateY(0); }
+}
+
+@keyframes spin {
+
+    0%, 18% { transform: rotateZ(0);
+        border-radius: 0.15em; }
+    38% { border-radius: 0.25em; }
+    66%, 100% { transform: rotateZ(1turn);
+        border-radius: 0.15em; }
+}
+
+@keyframes shadow {
+    0% { transform: scale(1);
+        filter: blur(0.02em);  }
+    25%, 60% { transform: scale(0.8);
+        filter: blur(0.06em); }
+    70% { transform: scale(1.1);
+        filter: blur(0.02em); }
+    90% { transform: scale(1); }
+}
+
+
+@keyframes colors {
+    0% { color: var(--general_txt); }
+    50% { color: var(--azul_f); }
+    100% { color: var(--general_txt); }
+}
+
+
+/***               [FIN] LOADER               ***/
+
+
+
+
+
+/* @media screen and (min-width: 1170px) {
+	.conte-main_conte_data_co-kpis .kpi {
+		width: calc(33% - 30px);
+	}
+}
+
+@media screen and (max-width: 1170px) {
+	.conte-main_conte_data_co-kpis .kpi {
+		width: calc(33% - 30px);
+	}
+}
+
+@media screen and (max-width: 970px) {
+	.conte-main_conte_data_co-kpis .kpi {
+		width: calc(33% - 30px);
+	}
+}
+
+@media screen and (max-width: 775px) {
+	.conte-main_menu {
+		width: 70px;
+	}
+	.conte-main_menu_logo {
+		height: 80px;
+		width: 70px;
+	}
+	.conte-main_left {
+		width: calc(100% - 70px);
+	}
+	.conte-main_menu_conte {
+		height: calc(100% - 95px);
+	}
+	.conte-main_menu_conte_text {
+		left: 65px;
+	}
+}
+
+@media screen and (max-width: 720px) {
+	.conte-main_conte_data_co-kpis .kpi {
+		width: calc(50% - 30px);
+	}
+}
+
+@media screen and (max-width: 880px) {
+	.form-input-grupo.mitad {
+		width: 100%;
+	}
+}
+
+@media screen and (max-width: 520px) {
+	.conte-main_conte_data_co-kpis .kpi {
+		width: calc(100% - 30px);
+	}
+} */
+
+
+/***                     [INI] UTIL                     ***/
+
+.util-mayu {
+	text-transform: uppercase;
+}
+
+.util-oculto {
+	display: none;
+}
+
+.util-txt-left {
+	text-align: left;
+}
+
+.util-font-s {
+	font-size: small;
+}
+
+.util-pos-left {
+	float: left;
+}
+
+.util-pos-rela {
+	position: relative;
+}
+
+.util_txt_azul {
+	color: var(--general_txt_a);
+}
+
+.util_txt_azul_f {
+	color: var(--gs_conf_main-TX08);
+	font-weight: bold;
+}
+
+.color-suc {
+    color: var(--gs_color-VE01);
+    fill: var(--gs_color-VE01);
+}
+
+.color-war {
+	color: var(--azul_f);
+    fill: var(--azul_f);
+}
+
+.color-inf {
+	color: var(--gs_color-AZ01);
+    fill: var(--gs_color-AZ01);
+}
+
+.color-err {
+	color: var(--gs_color-RO01);
+    fill: var(--gs_color-RO01);
+}
+
+.util_link:link {
+	color: var(--gs_conf_main-TX04);
+}
+
+.util_link:hover {
+	color: var(--gs_conf_main-TX02);
+}
+
+.util_link:visited {
+	color: var(--gs_conf_main-TX02);
+}
+
+.util_btn_svg {
+	fill: var(--gs_conf_main-TX04);
+	cursor: pointer;
+}
+
+.util_btn_svg:hover {
+	fill: var(--gs_conf_main-TX02);
+}
+
+.util_btn_svg .gran {
+	width: 20px;
+}
+
+.util_btn_svg .medi {
+	width: 15px;
+}
+
+.util_tab_row {
+	display: table-row;
+	width: 100%;
+}
+
+.util_tab_cel {
+	display: table-cell;
+	border-width: thin;
+	padding-left: 5px;
+	padding-right: 5px;
+}
+
+.util_ali_middl {
+	display: flex;
+    align-items: center;
+}
+
+.util_ali_do {
+	display: flex;
+    flex-direction: column;
+}
+
+/***                     [INI] UTIL                     ***/

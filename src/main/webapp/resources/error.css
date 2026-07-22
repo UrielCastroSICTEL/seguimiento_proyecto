@@ -1,0 +1,107 @@
+:root, :root.light {
+	--azul_: #959DB9;
+	--azul: #183264;
+	--azulCie: #b0c4de29;
+	--gris: #BABABA;
+	--obscuro: #000000;
+	--claro: #FFFFFF;
+	--fondo: #FFFFFF;
+}
+
+:root.dark {
+	--azul_: #183264;
+	--azul: #183264;
+	--azulCie: #183264;
+	--gris: #242427;
+	--obscuro: #000000;
+	--claro: #FFFFFF;
+	--fondo: #242427;
+}
+
+@font-face {
+	font-family: 'DIN Pro';
+	src: url(DINPro-Regular.otf) format("opentype");
+}
+
+@font-face {
+	font-family: 'DIN Pro Bold';
+	src: url("DINPro-Bold.otf") format("opentype");
+}
+
+.container {
+	font-family: 'DIN Pro';
+	background-color: var(--claro);
+	position: absolute;
+	display: flex;
+	height: 90%;
+	width: 94%;
+	margin: 3%;
+}
+
+.left {
+	background-color: var(--azul_);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 40%;
+}
+
+.left svg {
+	width: 70%;
+	height: 100%;
+}
+
+.right {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 60%;
+}
+
+.text-container {
+	color: var(--azul);
+	padding: 5%;
+}
+
+.code, .status {
+	font-family: 'DIN Pro Bold';
+}
+
+.description {
+	font-family: 'DIN Pro';
+	margin: 3% 0%;
+}
+
+.button-container {
+	margin: 5% 0%;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+}
+
+.button {
+	font-family: 'DIN Pro';
+	background-color: var(--azul);
+	color: var(--claro);
+	fill: var(--claro);
+	font-weight: 500;
+	border-radius: 3px;
+	cursor: pointer;
+	padding: 5px;
+	display: flex;
+	align-items: center;
+	border: 1px solid;
+	transition: 0.3s;
+}
+
+.button svg {
+	height: 32px;
+	padding: 2px;
+}
+
+.button:hover {
+	background-color: var(--azulCie);
+	color: var(--azul);
+	fill: var(--azul);
+	border: 1px solid;
+}
